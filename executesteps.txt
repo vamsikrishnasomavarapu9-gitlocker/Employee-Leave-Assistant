@@ -1,0 +1,11 @@
+## Installations :-
+pip install mcp
+pip install uv
+
+## Create my-first-mcp-server
+uv init my-first-mcp-server
+
+cd "D:\Employee MCP Server\my-first-mcp-server"
+>> uv run mcp install main.py
+
+
